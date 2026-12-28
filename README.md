@@ -27,9 +27,9 @@ My goal is to understand GenAI concepts deeply and implement real-world applicat
 - [ ] Prompt Optimization
 
 ### 2. LangChain
-- [] Introduction to LangChain
-- [] LLM Integration
-- [] Tools and Tool Calling
+- [ ] Introduction to LangChain
+- [ ] LLM Integration
+- [ ] Tools and Tool Calling
 - [ ] Prompt Templates
 - [ ] Chains and LCEL
 - [ ] Output Parsers
@@ -37,8 +37,8 @@ My goal is to understand GenAI concepts deeply and implement real-world applicat
 - [ ] Callbacks and Streaming
 
 ### 3. LangGraph
-- [x] LangGraph Fundamentals
-- [x] Basic Graph Workflows
+- [ ] LangGraph Fundamentals
+- [ ] Basic Graph Workflows
 - [ ] State Management
 - [ ] Conditional Edges
 - [ ] Cycles and Loops
@@ -128,8 +128,6 @@ My goal is to understand GenAI concepts deeply and implement real-world applicat
 - [ ] Agentic RAG
 
 ## 💻 Hands-on Implementations
-
-### 1. ReAct Calculator Agent
 **Status:** Currently learning and implementing.
 
 **Technologies:** Python, Groq, LangChain
